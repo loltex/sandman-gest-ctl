@@ -28,7 +28,7 @@ python main.py
 Show a gesture to the camera. Its name is printed and its command is sent to Sandman.
 Preview window behavior is defined by FLAGS set in `webcam.py`:
 - `FLAG_SHOW_CAM` - preview window with your camera, but without Hand Landmarker connections drawn.
-- `FLAG_DRAW_CONNECTIONS` - enable connections drawing.\
+- `FLAG_DRAW_CONNECTIONS` - enable connections drawing.
 
 Press `q` to stop.
 
